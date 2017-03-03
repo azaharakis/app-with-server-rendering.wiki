@@ -16,7 +16,7 @@ Serve a javascript bundle for the client
 - [Solution](https://github.com/azaharakis/app-with-server-rendering/tree/lesson_4)
 
 ### Improve the developer Experience (No Lesson)
-[Solution](https://github.com/azaharakis/app-with-server-rendering/compare/a022656...93fb5f6)
+[Solution](https://github.com/azaharakis/app-with-server-rendering/commit/c02d7dc899ea78bfbb053ff5b9ab098831c506c9)
 
 ### Lesson 4
 React Hello world
