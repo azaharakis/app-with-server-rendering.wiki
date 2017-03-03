@@ -53,5 +53,5 @@ Using Redux
 
 ### Lesson 10
 Routing
-- [Lesson](./PROBLEM.md) 
+- [Lesson](https://github.com/azaharakis/app-with-server-rendering/blob/lesson_10/PROBLEM.md) 
 - [Solution](https://github.com/azaharakis/app-with-server-rendering/compare/9b8e557...c1946d1)
