@@ -34,4 +34,4 @@ on the client it has no way of knowing what that data was, unless we tell it...
 `JSON.stringify(data);`
 
 ## Solution
-- [Solution](https://github.com/azaharakis/app-with-server-rendering/compare/0bc5c27...09c9e80)
+- [Solution](https://github.com/azaharakis/app-with-server-rendering/commit/bc3564a5ee9c6d9b22b14e1f1af4d36aea3c5308)
