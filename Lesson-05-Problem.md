@@ -1,4 +1,4 @@
-# Problem 
+# Working with data in react
 Within our new App component lets render some properties on the page from a hardcoded json file with the following contents
 ```json
 [
