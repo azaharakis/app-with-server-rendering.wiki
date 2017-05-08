@@ -13,7 +13,7 @@ Iteration Zero - Serve some HTML
 ### Lesson 3
 Serve a javascript bundle for the client
 - [Lesson](https://github.com/azaharakis/app-with-server-rendering/blob/lesson_3/PROBLEM.md) 
-- [Solution](https://github.com/azaharakis/app-with-server-rendering/tree/lesson_4)
+- [Solution](https://github.com/azaharakis/app-with-server-rendering/compare/f662b87446a3338adb45ec477ac6c42a839ec8f1...15911fbece0eff88b7265f1af44a4db8e65dcbfa)
 
 ### Improve the developer Experience (No Lesson)
 [Solution](https://github.com/azaharakis/app-with-server-rendering/commit/c02d7dc899ea78bfbb053ff5b9ab098831c506c9)
