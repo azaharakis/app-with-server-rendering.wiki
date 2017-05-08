@@ -15,6 +15,6 @@ Setup the tooling that will compile our client code to a public directory. rathe
 - Finally we want to ignore the public directory in our project from being committed
   
 ## Solution
-- [Solution](https://github.com/azaharakis/app-with-server-rendering/compare/1d3e542...a022656)
+- [Solution](https://github.com/azaharakis/app-with-server-rendering/compare/f662b87446a3338adb45ec477ac6c42a839ec8f1...15911fbece0eff88b7265f1af44a4db8e65dcbfa)
 
 
