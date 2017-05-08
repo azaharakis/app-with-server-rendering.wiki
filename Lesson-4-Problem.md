@@ -23,3 +23,5 @@ ReactDOM.render(<MyComponent />, document.getElementById("wrapper"));
 
 ### Bonus 
 - Can you make the component alert 'hello world' when you click it? 
+
+### [Solution](https://github.com/azaharakis/app-with-server-rendering/compare/da44acc6201ce86d50441163965c2b408b39b7b5...34e12e7057a5577e819847a9414fcfc5aa638515)
