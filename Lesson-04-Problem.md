@@ -7,10 +7,10 @@ Render a Hello world component on both client and server
 - We can use react to create the same component that can be rendered on the client and the server
     - Create a `./src/components` directory to place this component into.    
 - to create react markup on the server we can store the markup string in a variable
-`
+```js
 import ReactDOMServer from 'react-dom/server';
 const applicationString = ReactDOMServer.renderToString(<App />);
-` 
+```
 - We then need to inject it into the page module, so it can be sent to the browser.
 - If all we cared about was the markup we would be done but often we want to make these components 
  interactive on the client ad often we want to bind different types of events to these components
