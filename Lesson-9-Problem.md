@@ -83,4 +83,4 @@ export default connect(mapStateToProps)(ReactComponentClass)
 ```
 
 ## Solution
-- [Solution](https://github.com/azaharakis/app-with-server-rendering/compare/09c9e80...9b8e557)
+- [Solution](https://github.com/azaharakis/app-with-server-rendering/commit/0a4117564e8c626606349507b750ee64e6b86645)
