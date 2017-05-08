@@ -13,4 +13,4 @@ Create an application that logs 'Hello World' in the console and terminates
 - Ignore IDE files
 
 ## Solution
-- [Solution](https://github.com/azaharakis/app-with-server-rendering/compare/d0617ee...b0615e5)
+- [Solution](https://github.com/azaharakis/app-with-server-rendering/compare/2cc6541b1b3c0154a3fffa1fd4a4547b9a821497...lesson_2)
