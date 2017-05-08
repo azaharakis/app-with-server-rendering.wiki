@@ -1,4 +1,4 @@
-### Problem 
+# Routing 
 Currently our application only has one screen. It would be great to add additional screens
 to the application, such as a homepage, where in the future we could set it up so that users
  could perform a search. We can modify our application to take advantage of rendering our
@@ -10,9 +10,9 @@ From a high level we can visualize interaction's like this for a traditional web
 <div><img src="https://github.com/azaharakis/app-with-server-rendering/raw/lesson_10/docs/output1.png" /></div>
 And like this for a universal | isomorphic application
 <div><img src="https://github.com/azaharakis/app-with-server-rendering/raw/lesson_10/docs/output2.png" /></div> 
-Where with pages that have no API data requirements we can just render instiantaniously via javascript.
+Where with pages that have no API data requirements we can just render instantaneously via javascript.
 Under certain scenario's that has allowed us to go from page load speeds that took [18 seconds to 2 seconds](https://community.rea-group.com/blogs/tom/2016/10/10/unpacking-the-new-sold-experience-performance)
-with our replatformed [application](https://www.realestate.com.au/sold/list-1)
+with our re-platformed [application](https://www.realestate.com.au/sold/list-1)
 
 - Add a homepage which has a link to our results page of properties
 - Add a link back to the homepage from the results page
