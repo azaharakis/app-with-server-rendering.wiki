@@ -1,4 +1,5 @@
-#Problem 
+# Redux 
+
 Managing our application state will start to get tricky as the complexity of
 our application grows. The more Component's and deeper the component tree's become 
 passing data down as props to all these leaf components will start to become 
