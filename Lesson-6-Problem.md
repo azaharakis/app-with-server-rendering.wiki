@@ -27,4 +27,4 @@ they wont get any of our css? Can you think of a way we can put our css into a c
 it into the browser? [Here's a tip](https://github.com/webpack/extract-text-webpack-plugin/blob/webpack-1/README.md) 
 
 # Solution 
-- [Solution](https://github.com/azaharakis/app-with-server-rendering/compare/da44acc6201ce86d50441163965c2b408b39b7b5...34e12e7057a5577e819847a9414fcfc5aa638515)
+- [Solution](https://github.com/azaharakis/app-with-server-rendering/compare/92dca92d6a24759a26a5416cbee4947078649ae5...bde0f1f4e143c3aa753bbe369269dbd7da08d39f)
