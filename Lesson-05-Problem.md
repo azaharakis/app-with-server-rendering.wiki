@@ -25,9 +25,10 @@ The HTML should render 3 div's that look like this:
 # Tips
 - Within `./src/server` create a `mockData.json` file that has the above content:
 - can you `import` it into `./src/components/App.js` ? Do you get an error in the browser?
+
 <img src="https://github.com/azaharakis/app-with-server-rendering/raw/lesson_5/docs/output.png" />
-You may need to tell webpack how to load json files `yarn add json-loader` is a webpack loader that will compile json files.
-look at how we apply babel to js files it will be a very similar process.
+
+You may need to tell webpack how to load json files `yarn add json-loader` is a webpack loader that will compile json files. look at how we apply babel to js files it will be a very similar process.
 
 - Once you have the json ready to go, we'll need to iterate over the data to display each item. 
 Given our data source is an array, the `map` transformation looks like a great use case
