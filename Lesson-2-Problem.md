@@ -21,6 +21,6 @@ const html = (myVar) => `
 ```
   
 ## Solution
-- [Solution](https://github.com/azaharakis/app-with-server-rendering/compare/2cc6541b1b3c0154a3fffa1fd4a4547b9a821497...de71d1c5053d2619e7026f1fb9405ff99a19c8e3)
+- [Solution](https://github.com/azaharakis/app-with-server-rendering/compare/f662b87446a3338adb45ec477ac6c42a839ec8f1...15911fbece0eff88b7265f1af44a4db8e65dcbfa)
 
 
