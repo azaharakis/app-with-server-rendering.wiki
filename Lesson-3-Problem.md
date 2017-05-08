@@ -1,7 +1,7 @@
 # Problem
 Now that we have a server responding with a HTML document, lets add additional functionality so that 
 we may serve some javascript on the page that simply console logs.
-<img src="./docs/output.png" />
+<img src="https://github.com/azaharakis/app-with-server-rendering/raw/lesson_3/docs/output.png" />
 
 ## Bonus
 Setup the tooling that will compile our client code to a public directory. rather then just creating a public directory with
