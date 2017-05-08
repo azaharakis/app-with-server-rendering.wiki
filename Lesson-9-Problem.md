@@ -6,7 +6,8 @@ tedious, error prone and difficult to rearrange component tree's.
 
 Redux can help with this.
 <div><img src="https://github.com/azaharakis/app-with-server-rendering/raw/lesson_9/docs/output.png" /></div>
-Having your application data in store's allows you to [connect](https://egghead.io/lessons/javascript-redux-generating-containers-with-connect-from-react-redux-visibletodolist) components at any level deep 
+Having your application data in store's allows you to 
+[connect](https://egghead.io/lessons/javascript-redux-generating-containers-with-connect-from-react-redux-visibletodolist) components at any level deep 
 in a tree to this data.  
 
 - after the API data has been fetched utilize redux and [connect](https://egghead.io/lessons/javascript-redux-generating-containers-with-connect-from-react-redux-visibletodolist) it, 
