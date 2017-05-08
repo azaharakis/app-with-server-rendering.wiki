@@ -1,4 +1,4 @@
-# Problem (Create a web application framework)
+# Create a web application framework
 Setup express to serve a HTML document, that responds with a H1 tag 'Hello World' on http://localhost:3001/
 
 # Bonus
