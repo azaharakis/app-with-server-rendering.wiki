@@ -1,5 +1,5 @@
-# Problem 
-### Render a Hello world component on both client and server
+# React Hello world
+Render a Hello world component on both client and server
 
 
 # Tips
