@@ -2,7 +2,7 @@ App with Server side rendering Menu
 
 ### Lesson 1 
 Create a workspace
-- [Lesson](https://github.com/azaharakis/app-with-server-rendering/blob/lesson_1/PROBLEM.md) 
+- [Lesson](https://github.com/azaharakis/app-with-server-rendering/wiki/Lesson-1-Problem) 
 - [Solution](https://github.com/azaharakis/app-with-server-rendering/tree/lesson_2)
 
 ### Lesson 2
