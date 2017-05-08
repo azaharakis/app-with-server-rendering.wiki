@@ -1,4 +1,4 @@
-# Problem 
+# Create a workspace 
 
 Create an application that logs 'Hello World' in the console and terminates
 
