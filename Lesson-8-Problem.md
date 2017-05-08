@@ -23,7 +23,7 @@ App.fetchData().then(data => {
 
 # Bonus
 Chances are if you haven't made any changes to `./src/client/index` you'll be getting a javascript error in the browser
-<div><img src="./docs/output2.png" /></div> 
+<div><img src="https://github.com/azaharakis/app-with-server-rendering/raw/lesson_8/docs/output2.png" /></div> 
 Although the page has shown the correct results
 This is because we are trying to 'hydrate' the App on the client side without any data! This makes sense
 all the server is doing is sending a html response to the browser. When we re-render the app again 
