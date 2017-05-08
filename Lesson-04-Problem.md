@@ -16,10 +16,10 @@ const applicationString = ReactDOMServer.renderToString(<App />);
  interactive on the client ad often we want to bind different types of events to these components
  this needs to be done on the client.
 - to output a react component on the client we do this: 
-`
+```js
 import reactDOM from 'react-dom';
 ReactDOM.render(<MyComponent />, document.getElementById("wrapper"));
-`
+```
 
 ### Bonus 
 - Can you make the component alert 'hello world' when you click it? 
