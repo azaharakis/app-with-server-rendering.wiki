@@ -3,7 +3,7 @@ App with Server side rendering Menu
 ### Lesson 1 
 Create a workspace
 - [Lesson](https://github.com/azaharakis/app-with-server-rendering/wiki/Lesson-1-Problem) 
-- [Solution](https://github.com/azaharakis/app-with-server-rendering/tree/lesson_2)
+- [Solution](https://github.com/azaharakis/app-with-server-rendering/compare/2cc6541b1b3c0154a3fffa1fd4a4547b9a821497...de71d1c5053d2619e7026f1fb9405ff99a19c8e3)
 
 ### Lesson 2
 Iteration Zero - Serve some HTML
