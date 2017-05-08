@@ -13,7 +13,7 @@ Serve a javascript bundle for the client
 - [Lesson](https://github.com/azaharakis/app-with-server-rendering/blob/lesson_3/PROBLEM.md) 
 
 ### Improve the developer Experience (No Lesson)
-[Solution](https://github.com/azaharakis/app-with-server-rendering/commit/c02d7dc899ea78bfbb053ff5b9ab098831c506c9)
+[Solution](https://github.com/azaharakis/app-with-server-rendering/commit/da44acc6201ce86d50441163965c2b408b39b7b5)
 
 ### Lesson 4
 React Hello world
